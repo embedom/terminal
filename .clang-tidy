@@ -1,0 +1,4 @@
+---
+InheritParentConfig: true
+HeaderFilterRegex: '(.*/)?Terminal/.*'
+FormatStyle: file
