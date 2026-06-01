@@ -1,4 +1,4 @@
 ---
 InheritParentConfig: true
-HeaderFilterRegex: '(.*/)?Terminal/.*'
+HeaderFilterRegex: '(.*/)?Terminal/Terminal/.*'
 FormatStyle: file
